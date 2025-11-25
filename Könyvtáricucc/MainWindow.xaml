@@ -35,4 +35,28 @@
 				<ComboBoxItem Content="Mese"/>
 			</ComboBox>
 		</StackPanel>
+		<!-- Értesítések -->
+		<GroupBox Header="Értesítések" Grid.Row="3" Margin="0,5">
+			<StackPanel>
+				<CheckBox Name="chHirlevel" Content="Hírlevél"/>
+				<CheckBox Name="chSms" Content="SMS értesítés"/>
+			</StackPanel>
+		</GroupBox>
+
+		<!-- Tagság -->
+		<GroupBox Header="Tagsági típus" Grid.Row="4" Margin="0,5">
+			<StackPanel>
+				<RadioButton Name="rbNormal" Content="Normál"/>
+				<RadioButton Name="rbDiak" Content="Diák"/>
+				<RadioButton Name="rbNyugdijas" Content="Nyugdíjas"/>
+			</StackPanel>
+		</GroupBox>
+
+		<!-- Mentés + ListBox -->
+		<StackPanel Grid.Row="5" Margin="0,10">
+			<Button Name="btnMentes" Content="Mentés" Width="150" Click="btnMentes_Click"/>
+			<TextBlock Name="tbVisszajelzes" Margin="5" Foreground="Green"/>
+			<ListBox Name="lbOlvasok" Height="180"/>
+		</StackPanel>
+	</Grid>
 </Window>
