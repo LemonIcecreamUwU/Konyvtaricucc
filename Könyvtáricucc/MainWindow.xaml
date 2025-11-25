@@ -18,4 +18,21 @@
 			<TextBlock Text="Név:" Width="120"/>
 			<TextBox Name="tbNev" Width="200"/>
 		</StackPanel>
+		<!-- Életkor -->
+		<StackPanel Grid.Row="1" Orientation="Horizontal">
+			<TextBlock Text="Életkor:" Width="120"/>
+			<TextBox Name="tbEletkor" Width="200"/>
+		</StackPanel>
+
+		<!-- Műfaj -->
+		<StackPanel Grid.Row="2" Orientation="Horizontal">
+			<TextBlock Text="Kedvenc műfaj:" Width="120"/>
+			<ComboBox Name="cbMufaj" Width="200">
+				<ComboBoxItem Content="Regény"/>
+				<ComboBoxItem Content="Sci-fi"/>
+				<ComboBoxItem Content="Fantasy"/>
+				<ComboBoxItem Content="Ismeretterjesztő"/>
+				<ComboBoxItem Content="Mese"/>
+			</ComboBox>
+		</StackPanel>
 </Window>
